@@ -1,8 +1,8 @@
 {
   "difficultyCounts": {
-    "easy": 864,
-    "normal": 1393,
-    "hard": 2116
+    "easy": 762,
+    "normal": 1338,
+    "hard": 2198
   },
   "id": "all",
   "minScore": 1000,
@@ -12,9 +12,9 @@
   "children": [
     {
       "difficultyCounts": {
-        "easy": 74,
-        "normal": 158,
-        "hard": 290
+        "easy": 65,
+        "normal": 143,
+        "hard": 299
       },
       "id": "all-empires",
       "minScore": 25,
@@ -25,9 +25,9 @@
     },
     {
       "difficultyCounts": {
-        "easy": 113,
-        "normal": 212,
-        "hard": 362
+        "easy": 87,
+        "normal": 193,
+        "hard": 368
       },
       "id": "all-conflicts",
       "minScore": 22,
@@ -38,9 +38,9 @@
     },
     {
       "difficultyCounts": {
-        "easy": 238,
-        "normal": 428,
-        "hard": 613
+        "easy": 188,
+        "normal": 390,
+        "hard": 628
       },
       "id": "all-monarchs",
       "minScore": 30,
@@ -51,9 +51,9 @@
     },
     {
       "difficultyCounts": {
-        "easy": 15,
-        "normal": 38,
-        "hard": 195
+        "easy": 13,
+        "normal": 27,
+        "hard": 188
       },
       "id": "all-popes",
       "minScore": 20,
@@ -64,9 +64,9 @@
     },
     {
       "difficultyCounts": {
-        "easy": 2,
+        "easy": 3,
         "normal": 5,
-        "hard": 31
+        "hard": 38
       },
       "id": "all-space",
       "minScore": 15,
@@ -77,7 +77,7 @@
     },
     {
       "difficultyCounts": {
-        "easy": 7,
+        "easy": 8,
         "normal": 17,
         "hard": 38
       },
@@ -90,9 +90,9 @@
     },
     {
       "difficultyCounts": {
-        "easy": 175,
-        "normal": 231,
-        "hard": 265
+        "easy": 195,
+        "normal": 275,
+        "hard": 327
       },
       "id": "all-companies",
       "minScore": 40,
@@ -103,9 +103,9 @@
     },
     {
       "difficultyCounts": {
-        "easy": 240,
-        "normal": 304,
-        "hard": 322
+        "easy": 203,
+        "normal": 288,
+        "hard": 312
       },
       "id": "all-tv",
       "minScore": 25,
